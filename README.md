@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner-v2.svg" width="100%" alt="Himpadma Patel: machine learning, deep learning and generative AI"></p>
 
 <p align="center">
-<a href="LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="https://www.linkedin.com/in/himpadma-patel-0622ab283/"></a>
-<a href="mailto:himpadma2004@gmail.com"><img src="https://img.shields.io/badge/Email-f08fb8?style=for-the-badge" alt="Email"></a>
+<a href="https://www.linkedin.com/in/himpadma-patel-0622ab283/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LINKEDIN"></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=himpadma2004@gmail.com"><img src="https://img.shields.io/badge/Email-f08fb8?style=for-the-badge" alt="Email"></a>
 </p>
 
 Computer Engineering student at CHARUSAT (2023–2027). I like thinking in systems: how data flows, how people behave and how a model should adapt over time. I also write, and storytelling shapes how I frame problems.
