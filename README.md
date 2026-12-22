@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Himpadma Patel: machine learning, deep learning and generative AI"></p>
+<p align="center"><img src="assets/banner-v2.svg" width="100%" alt="Himpadma Patel: machine learning, deep learning and generative AI"></p>
 
 <p align="center">
 <a href="LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
