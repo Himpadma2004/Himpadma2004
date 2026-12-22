@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner-v2.svg" width="100%" alt="Himpadma Patel: machine learning, deep learning and generative AI"></p>
 
 <p align="center">
-<a href="LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="https://www.linkedin.com/in/himpadma-patel-0622ab283/"></a>
 <a href="mailto:himpadma2004@gmail.com"><img src="https://img.shields.io/badge/Email-f08fb8?style=for-the-badge" alt="Email"></a>
 </p>
 
